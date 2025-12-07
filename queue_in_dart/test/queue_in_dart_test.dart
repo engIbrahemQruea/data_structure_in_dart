@@ -1,4 +1,4 @@
-import 'package:stack/stack.dart';
+import 'package:queue_in_dart/queue_in_dart.dart';
 import 'package:test/test.dart';
 
 void main() {
